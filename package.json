@@ -1,0 +1,14 @@
+{
+  "name": "laundrylogic-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static website for Laundry Logic",
+  "scripts": {
+    "dev": "vite --host",
+    "start": "vite --host",
+    "build": "vite build"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}
